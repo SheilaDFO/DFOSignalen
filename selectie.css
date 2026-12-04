@@ -1,0 +1,28 @@
+/* DFO Signalen – selecteren en downloaden */
+.kies { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #0c5fa8; background: #eef5fb; padding: 6px 14px; border-radius: 999px; cursor: pointer; margin-bottom: 12px; user-select: none; }
+.kies input { width: 17px; height: 17px; accent-color: #0c5fa8; cursor: pointer; margin: 0; }
+article.item { transition: box-shadow .15s, background .15s; border-radius: 10px; }
+article.item.gekozen { background: #f5f9fd; box-shadow: 0 0 0 3px #0c5fa8; padding: 18px; margin-left: -18px; margin-right: -18px; }
+article.item.gekozen .kies { background: #0c5fa8; color: #fff; }
+
+.selectiebalk { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: #1f2933; color: #fff; box-shadow: 0 -4px 18px rgba(0,0,0,.18); font-family: Poppins, Arial, sans-serif; }
+.sb-in { max-width: 1000px; margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 14px; }
+.sb-teller strong { font-size: 16px; }
+.selectiebalk button { font: inherit; font-size: 13px; font-weight: 600; border-radius: 6px; padding: 8px 14px; cursor: pointer; border: 1px solid rgba(255,255,255,.35); background: transparent; color: #fff; }
+.selectiebalk button:hover { background: rgba(255,255,255,.1); }
+.selectiebalk .sb-dl { background: #0c5fa8; border-color: #0c5fa8; }
+.selectiebalk .sb-dl:hover { background: #0a4f8c; }
+.selectiebalk .sb-dl:disabled { opacity: .45; cursor: not-allowed; }
+.sb-opl { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; cursor: pointer; }
+.sb-opl input { accent-color: #0c5fa8; }
+.sb-spacer { flex: 1; }
+body.heeft-selectiebalk { padding-bottom: 72px; }
+
+@media print {
+  .kies, .selectiebalk { display: none !important; }
+  body.heeft-selectiebalk { padding-bottom: 0; }
+  article.item.gekozen { background: none; box-shadow: none; padding: 0; margin-left: 0; margin-right: 0; }
+  body.print-selectie article.item:not(.gekozen) { display: none !important; }
+  body.print-selectie .inhoud { display: none !important; }
+  body.print-zonder-opleidingen .opleidingen-blok { display: none !important; }
+}
