@@ -51,7 +51,17 @@
   footer { background: var(--blauw); color: #fff; font-size: 13px; }
   footer .wrap { padding-top: 28px; padding-bottom: 28px; text-align: center; }
   footer a { color: #fff; }
-  @media (max-width: 600px) { .site-header .btn { display: none; } article h2 { font-size: 22px; } }
+  .dl-groep { display: flex; gap: 10px; flex-wrap: wrap; }
+  @media print {
+    @page { size: A4; margin: 12mm 0; }
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { font-size: 13px; }
+    .dl, .dl-groep, .site-header .btn { display: none !important; }
+    .hero .wrap { padding-top: 40px; padding-bottom: 36px; }
+    article { break-inside: avoid; margin-bottom: 28px; }
+    .cursus { break-inside: avoid; }
+    main .wrap { padding-top: 24px; padding-bottom: 16px; }
+  }  @media (max-width: 600px) { .site-header .btn { display: none; } article h2 { font-size: 22px; } }
 </style>
 </head>
 <body>
@@ -64,7 +74,7 @@
 
 <header class="site-header"><div class="wrap">
   <a target="_blank" rel="noopener" href="https://www.dfosignalen.nl"><img src="https://www.dfosignalen.nl/assets/files/logolinks-1.png" alt="Logo Bureau DFO - dienstverlening voor financiële ondernemers"></a>
-  <a class="btn btn-ghost" href="DFO-Signalen-264-week-50-2026.docx" download>Download deze nieuwsbrief in Word</a>
+  <div class="dl-groep"><a class="btn btn-ghost dl" href="DFO-Signalen-264-week-50-2026.pdf" download>Download PDF</a><a class="btn btn-ghost dl" href="DFO-Signalen-264-week-50-2026.docx" download>Download Word</a></div>
 </div></header>
 
 <section class="hero"><div class="wrap">
@@ -72,8 +82,9 @@
   <p>Week 50<br>7 - 13 december 2026</p>
   <div class="knoppen">
     <a target="_blank" rel="noopener" class="btn" href="https://www.dfosignalen.nl">Meld je gratis aan</a>
-    <a class="btn btn-ghost" href="DFO-Signalen-264-week-50-2026.docx" download>Download in Word</a>
-    <a class="btn btn-ghost" href="spotler-DFO-Signalen-264-week-50-2026.html" download>Download Spotler-export</a>
+    <a class="btn btn-ghost dl" href="DFO-Signalen-264-week-50-2026.pdf" download>Download in PDF</a>
+    <a class="btn btn-ghost dl" href="DFO-Signalen-264-week-50-2026.docx" download>Download in Word</a>
+    <a class="btn btn-ghost dl" href="spotler-DFO-Signalen-264-week-50-2026.html" download>Download Spotler-export</a>
   </div>
 </div></section>
 
@@ -156,8 +167,9 @@
 <article class="delen">
   <h2>Ook een signaal voor het onafhankelijk intermediair delen?</h2>
   <p>Laat het ons weten via <a target="_blank" rel="noopener" href="mailto:signalen@dfobv.nl">signalen@dfobv.nl</a> of bel naar 033 258 04 60.</p>
+  <div class="dl-groep dl"><a class="btn" href="DFO-Signalen-264-week-50-2026.pdf" download>Download deze nieuwsbrief in PDF</a>
   <a class="btn" href="DFO-Signalen-264-week-50-2026.docx" download>Download deze nieuwsbrief in Word</a>
-  <a class="btn btn-ghost" href="spotler-DFO-Signalen-264-week-50-2026.html" download>Download de Spotler-export (HTML)</a>
+  <a class="btn btn-ghost" href="spotler-DFO-Signalen-264-week-50-2026.html" download>Download de Spotler-export (HTML)</a></div>
 </article>
 </div></main>
 
