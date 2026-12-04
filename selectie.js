@@ -11,7 +11,7 @@
   var sub = ((document.querySelector('.hero p') || {}).innerText || '').replace(/\s*\n\s*/g, ' · ').trim();
   var banner = document.body.getAttribute('data-banner') || '';
   var basis = location.href.replace(/[#?].*$/, '').replace(/[^\/]*$/, '');
-  var bestandsnaam = (document.title || 'DFO-Signalen').replace(/[–—]/g, '-').replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-');
+  var bestandsnaam = (document.title || 'DFO-Signalen').replace(/[–—]/g, '-').replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-').replace(/-+/g, '-');
 
   /* ---------- selectievakjes ---------- */
   items.forEach(function (art, i) {
